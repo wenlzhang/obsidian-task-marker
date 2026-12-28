@@ -43,7 +43,7 @@ jobs:
           echo "$CHANGELOG" > changelog.md
           
       - name: Create Release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v3
         with:
           body_path: changelog.md
           draft: true
